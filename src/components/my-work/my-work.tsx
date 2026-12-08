@@ -99,7 +99,6 @@ const projectGroups: ProjectGroup[] = [
                 title: 'Scrap anything',
                 screenshot: '/assets/projects/scrapanything.png',
                 description: 'Scrap anything easily, without setup and without worrying about detection.',
-                link: 'https://files-panda.idontknowhatimdoing.com/dashboard',
                 logo: true,
             },
             {
