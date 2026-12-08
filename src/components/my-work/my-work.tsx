@@ -22,50 +22,6 @@ interface ProjectGroup {
 
 const projectGroups: ProjectGroup[] = [
     {
-        title: 'YouTube',
-        projects: [
-            {
-                title: 'RepoGamesStudio',
-                screenshot: '/assets/projects/yt-repogamesstudio.jpg',
-                description: 'Programming stuff. Made in Poland. Computer graphics, shaders and game experiments.',
-                link: 'https://www.youtube.com/@repogamesstudio2366',
-                logo: true,
-            },
-            {
-                title: 'Financial Panda',
-                screenshot: '/assets/projects/yt-financialpanda.jpg',
-                description: 'Stock market videos (in Polish) made for my Financial Panda app.',
-                link: 'https://www.youtube.com/@Financial_Panda',
-                logo: true,
-            },
-        ],
-    },
-    {
-        title: 'Chrome extensions',
-        projects: [
-            {
-                title: 'RemoveAnnoyance',
-                screenshot: '/assets/projects/removeannoyance.png',
-                description: 'A Chrome / Brave extension that removes cookie and GDPR dialogs, newsletter popups and push prompts ' +
-                    'before you see them. Its own engine for uBlock Origin / AdGuard filters clicks "Reject" in consent dialogs for you.',
-                link: 'https://chromewebstore.google.com/detail/removeannoyance/ilncbckmakgicbccafjhlpmpnaphanap',
-            },
-            {
-                title: 'CookiesBlock',
-                screenshot: '/assets/icons/cookiesblock.png',
-                description: 'A Chrome extension that blocked cookie banners on websites.',
-                logo: true,
-            },
-            {
-                title: 'WhoAmI',
-                screenshot: '/assets/projects/whoami.jpg',
-                description: 'Your digital mirror - an extension that recommends books, movies, series, games, courses and local events ' +
-                    'based on your browsing history.',
-                link: 'https://whoami.idontknowhatimdoing.com/',
-            },
-        ],
-    },
-    {
         title: 'WebDev',
         projects: [
             {
@@ -99,6 +55,7 @@ const projectGroups: ProjectGroup[] = [
                 title: 'Sell your SaaS',
                 screenshot: '/assets/sell.png',
                 description: 'An app for promoting boring stuff.',
+                link: 'https://www.youtube.com/watch?v=A7bh1-ddCO4',
                 logo: true,
             },
             {
@@ -121,8 +78,54 @@ const projectGroups: ProjectGroup[] = [
             },
             {
                 title: 'One Day of Fame',
+                screenshot: '/assets/projects/onedayoffame.jpg',
                 description: 'A big sunshine ball that filled up with every visit. The last person to enter got a chunk of the page ' +
                     'for the whole day.',
+            },
+            {
+                title: 'Bookowski',
+                screenshot: '/assets/projects/bookowski.jpg',
+                description: "Let's write a book with AI, in collaboration - readers add the next sentences of a noir novel " +
+                    "in Bukowski's style.",
+                link: 'https://bookowski.idontknowhatimdoing.com/',
+            },
+            {
+                title: 'LightyErrors',
+                screenshot: '/assets/projects/lightyerrors.jpg',
+                description: 'A lightweight, self-hosted Sentry clone: readable stack traces and one e-mail when something new breaks.',
+                link: 'https://lighty.idontknowhatimdoing.com/',
+            },
+            {
+                title: 'Scrap anything',
+                screenshot: '/assets/projects/scrapanything.png',
+                description: 'Scrap anything easily, without setup and without worrying about detection.',
+                link: 'https://files-panda.idontknowhatimdoing.com/dashboard',
+                logo: true,
+            },
+            {
+                title: 'Resume Booster',
+                screenshot: '/assets/projects/makemyresumebetter.jpg',
+                description: 'AI resume optimization: makes your resume ATS-friendly and tailors it to a specific job offer.',
+                link: 'https://makemyresumebetter.com/',
+            },
+            {
+                title: 'ShareConfig',
+                screenshot: '/assets/projects/shareconfig.png',
+                description: 'An app for sharing your configs for games, apps and more without the hassle.',
+                link: 'http://shareconfig.com/',
+                logo: true,
+            },
+            {
+                title: 'OLX flat scraper',
+                screenshot: '/assets/projects/olxscraper.png',
+                description: 'Scraping apartment offers from OLX.',
+                logo: true,
+            },
+            {
+                title: 'Standup',
+                screenshot: '/assets/projects/standup.png',
+                description: 'A tool that merges data from Jira and GitHub and creates your standup update.',
+                logo: true,
             },
         ],
     },
@@ -136,11 +139,69 @@ const projectGroups: ProjectGroup[] = [
                 link: 'https://www.shadertoy.com/user/therepo90',
                 logo: true,
             },
+            {
+                title: 'Metrics',
+                screenshot: '/assets/projects/metrics.png',
+                description: 'A simple, lightweight metrics util for a VPS - no configuration needed.',
+                logo: true,
+            },
+            {
+                title: 'wgl-loader',
+                screenshot: '/assets/projects/wglloader.png',
+                description: 'A lightweight WebGL loading animation.',
+                link: 'https://github.com/therepo90/wgl-loader',
+                logo: true,
+            },
+            {
+                title: 'YouTube summary',
+                screenshot: '/assets/projects/youtubesummary.png',
+                description: 'Summarizes the content of a YouTube video from its transcript.',
+                logo: true,
+            },
+        ],
+    },
+    {
+        title: 'Chrome extensions',
+        projects: [
+            {
+                title: 'RemoveAnnoyance',
+                screenshot: '/assets/projects/removeannoyance.png',
+                description: 'A Chrome / Brave extension that removes cookie and GDPR dialogs, newsletter popups and push prompts ' +
+                    'before you see them. Its own engine for uBlock Origin / AdGuard filters clicks "Reject" in consent dialogs for you.',
+                link: 'https://chromewebstore.google.com/detail/removeannoyance/ilncbckmakgicbccafjhlpmpnaphanap',
+            },
+            {
+                title: 'CookiesBlock',
+                screenshot: '/assets/icons/cookiesblock.png',
+                description: 'A Chrome extension that blocked cookie banners on websites.',
+                link: 'https://www.youtube.com/watch?v=Wt8NOtzGdds',
+                logo: true,
+            },
+            {
+                title: 'WhoAmI',
+                screenshot: '/assets/projects/whoami.jpg',
+                description: 'Your digital mirror - an extension that recommends books, movies, series, games, courses and local events ' +
+                    'based on your browsing history.',
+                link: 'https://whoami.idontknowhatimdoing.com/',
+            },
         ],
     },
     {
         title: 'Games',
         projects: [
+            {
+                title: 'Witch Riddles',
+                screenshot: '/assets/games/witchriddles-feature.jpg',
+                description: 'A Unity riddle game: 100 brain-teasing riddles - beat the hourglass and outwit Edwina the witch!',
+                link: 'https://www.youtube.com/watch?v=7Bn9PVd0lnU',
+                gallery: [
+                    '/assets/games/witchriddles-1.jpg',
+                    '/assets/games/witchriddles-2.jpg',
+                    '/assets/games/witchriddles-3.jpg',
+                    '/assets/games/witchriddles-4.jpg',
+                    '/assets/games/witchriddles-5.jpg',
+                ],
+            },
             {
                 title: 'Makrel giełdowy',
                 screenshot: '/assets/projects/makrel-feature-graphic.jpg',
@@ -228,12 +289,36 @@ const projectGroups: ProjectGroup[] = [
         ],
     },
     {
-        title: 'Electronics',
-        projects: [],
+        title: 'AI Experiments',
+        projects: [
+            {
+                title: 'Clipforge',
+                screenshot: '/assets/projects/clipforge.jpg',
+                description: 'Video editing, but actually working and fast.',
+            },
+        ],
     },
     {
-        title: 'Career',
-        projects: [],
+        title: 'Electronics',
+        projects: [
+            {
+                title: 'Secret box',
+                description: 'A secret box.',
+                link: 'https://photos.google.com/share/AF1QipPHf2qJL2vIedDIArHuQWrLw8yA4RUmODG2TWGDyI5KGJXSOKjkSLZNDeeqRlwRiw/photo/AF1QipM33NeUuNd9Hx4s5tqT0Esn0RiwnaR6ukJVpg2Q?key=NGpwaGxLTU40S2JHcXlPbk5GZ3hjNFBDandDNFFn',
+            },
+        ],
+    },
+    {
+        title: 'YouTube',
+        projects: [
+            {
+                title: 'RepoGamesStudio',
+                screenshot: '/assets/projects/yt-repogamesstudio.jpg',
+                description: 'Programming stuff. Made in Poland. Computer graphics, shaders and game experiments.',
+                link: 'https://www.youtube.com/@repogamesstudio2366',
+                logo: true,
+            },
+        ],
     },
 ];
 
